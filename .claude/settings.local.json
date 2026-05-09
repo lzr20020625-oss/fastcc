@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell(git config *)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\", \"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\", \"User\"\\); cd C:\\\\Users\\\\Admin\\\\Desktop\\\\fast-cc; git status)",
+      "PowerShell(git *)"
+    ]
+  }
+}
